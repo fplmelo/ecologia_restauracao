@@ -28,7 +28,7 @@ website:
         href: exercises/index.qmd
       - text: "Recursos"
         href: resources/index.qmd
-      - text: "Tipo de Avaliação"
+      - text: "Prova"
         href: avaliacao_final.qmd
       # - text: "Prova Final"
       #   href: avaliacao_final.qmd
