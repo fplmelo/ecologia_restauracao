@@ -1,0 +1,66 @@
+---
+title: "Avaliação Final — Ecologia da Restauração"
+subtitle: "Universidade Federal de Pernambuco (UFPE)"
+# date: "2026-11-27"
+format:
+   pdf:
+    documentclass: article
+    geometry: margin=2.5cm
+---
+
+**Nome:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
+**Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_  
+
+---
+
+### Instruções Gerais
+* **Duração da Prova:** 2 horas (120 minutos).
+* **Valor Total:** 10,0 pontos (2,0 pontos por questão).
+* **Orientação:** Responda às 5 questões discursivas de forma clara, crítica e fundamentada nos conceitos teóricos, ecológicos, legais e sociopolíticos trabalhados na disciplina.
+
+---
+
+### Questão 1 — Definição de Restauração segundo a SER (2,0 pontos)
+
+A *Society for Ecological Restoration* (SER) consolida a definição internacionalmente mais adotada para o campo, definindo a **restauração ecológica** como o processo de assistir a recuperação de um ecossistema que foi degradado, danificado ou destruído, diferenciando-a da **ecologia da restauração**. Ao longo das últimas décadas, documentos como o *Primer* (2004) e os *Padrões Internacionais* (2019) ampliaram essa compreensão para além da dimensão estritamente biofísica.
+
+**Com base nisso:**  
+Diferencie **ecologia da restauração** de **restauração ecológica** e explique o caráter *intencional* dessa prática em relação à saúde, integridade e sustentabilidade dos ecossistemas.  
+
+---
+
+### Questão 2 — Metas de Restauração (2,0 pontos)
+
+Definir metas claras e mensuráveis é uma exigência central nos projetos de restauração ecológica e nos protocolos de monitoramento (como nos Padrões da SER e nos manuais técnicos brasileiros). No entanto, a literatura recente aponta que as metas de restauração não são definidas exclusivamente por critérios biofísicos neutros, envolvendo escolhas sobre o que se pretende recuperar e para quem.
+
+**Responda:**  
+a) Explique o papel do ecossistema de referência e dos indicadores de monitoramento (estruturais, de diversidade e de processos ecológicos) na definição e avaliação das metas de um projeto de restauração.  
+
+
+---
+
+### Questão 3 — Estágios Alternativos e Trajetórias Sucessionais (2,0 pontos)
+
+Na ecologia de comunidades clássica, a sucessão era frequentemente interpretada como um processo linear que convergia inevitavelmente para uma única comunidade clímax. A ecologia contemporânea e a ecologia da restauração, contudo, reconhecem que ecossistemas perturbados podem seguir múltiplas trajetórias sucessionais ou permanecer retidos em **estados estáveis alternativos** (estágios alternativos).
+
+**Analise esse conceito no contexto da restauração:**  
+De que maneira o reconhecimento de estágios alternativos orienta a tomada de decisão prática na restauração (incluindo a escolha entre condução da regeneração, intervenções ativas para quebrar barreiras ou a adoção de um ecossistema alternativo na árvore de decisão de referência)?
+
+---
+
+### Questão 4 — Ecologia Política da Restauração (2,0 pontos)
+
+Iniciativas globais como a Década da Restauração de Ecossistemas (2021–2030) frequentemente retratam a restauração como uma solução estritamente técnica e consensual. Em contraponto, a **Ecologia Política** e a **Ecologia Política Feminista** propõem a questão central: *"Restauração para quem e por quem?"*.
+
+**Construa uma análise crítica contemplando:**  
+Quais princípios e práticas de governança devem ser adotados para construir uma restauração **centrada nas pessoas** e justa para Povos Indígenas e Comunidades Locais (IPs e LCs).
+
+---
+
+### Questão 5 — Importância da Restauração para a Conservação da Biodiversidade e o Combate às Mudanças Climáticas no Brasil (2,0 pontos)
+
+O Brasil assumiu compromissos internacionais ambiciosos no âmbito do Acordo de Paris (UNFCCC) e da Convenção sobre Diversidade Biológica (CDB), ao mesmo tempo em que possui um marco regulatório interno centrado na Lei nº 12.651/2012 (Lei de Proteção da Vegetação Nativa) e em políticas públicas específicas de recuperação da vegetação nativa.
+
+**Explique:**  
+Como a restauração ecológica contribui simultaneamente para a **conservação da biodiversidade** (em paisagens fragmentadas) e para a **mitigação e adaptação às mudanças climáticas** (considerando o papel dos estoques de carbono e das metas brasileiras de redução de emissões e restauração de 12 milhões de hectares até 2030).  
+
