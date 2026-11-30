@@ -3,20 +3,32 @@ title: "Avaliação Final — Ecologia da Restauração"
 subtitle: "Universidade Federal de Pernambuco (UFPE)"
 # date: "2026-11-27"
 format:
+<<<<<<< HEAD
   pdf:
+=======
+   pdf:
+>>>>>>> 5723c611fe0ec0439672d7b4c4399ab173cd1d5f
     documentclass: article
     geometry: margin=2.5cm
 ---
 
 **Nome:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
+<<<<<<< HEAD
 **Matrícula:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_  
+=======
+**Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_  
+>>>>>>> 5723c611fe0ec0439672d7b4c4399ab173cd1d5f
 
 ---
 
 ### Instruções Gerais
 * **Duração da Prova:** 2 horas (120 minutos).
 * **Valor Total:** 10,0 pontos (2,0 pontos por questão).
+<<<<<<< HEAD
 * **Orientação:** Responda às 5 questões discursivas de forma clara, crítica e fundamentada nos conceitos teóricos, ecológicos, legais e sociopolíticos trabalhados na disciplina. Recomenda-se dedicar cerca de 20 a 25 minutos para cada questão.
+=======
+* **Orientação:** Responda às 5 questões discursivas de forma clara, crítica e fundamentada nos conceitos teóricos, ecológicos, legais e sociopolíticos trabalhados na disciplina.
+>>>>>>> 5723c611fe0ec0439672d7b4c4399ab173cd1d5f
 
 ---
 
@@ -27,7 +39,10 @@ A *Society for Ecological Restoration* (SER) consolida a definição internacion
 **Com base nisso:**  
 Diferencie **ecologia da restauração** de **restauração ecológica** e explique o caráter *intencional* dessa prática em relação à saúde, integridade e sustentabilidade dos ecossistemas.  
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 5723c611fe0ec0439672d7b4c4399ab173cd1d5f
 ---
 
 ### Questão 2 — Metas de Restauração (2,0 pontos)
@@ -35,7 +50,11 @@ Diferencie **ecologia da restauração** de **restauração ecológica** e expli
 Definir metas claras e mensuráveis é uma exigência central nos projetos de restauração ecológica e nos protocolos de monitoramento (como nos Padrões da SER e nos manuais técnicos brasileiros). No entanto, a literatura recente aponta que as metas de restauração não são definidas exclusivamente por critérios biofísicos neutros, envolvendo escolhas sobre o que se pretende recuperar e para quem.
 
 **Responda:**  
+<<<<<<< HEAD
 Explique o papel do **ecossistema de referência** e dos **indicadores de monitoramento** (estruturais, de diversidade e de processos ecológicos) na definição e avaliação das metas de um projeto de restauração.  
+=======
+a) Explique o papel do ecossistema de referência e dos indicadores de monitoramento (estruturais, de diversidade e de processos ecológicos) na definição e avaliação das metas de um projeto de restauração.  
+>>>>>>> 5723c611fe0ec0439672d7b4c4399ab173cd1d5f
 
 
 ---
@@ -45,8 +64,12 @@ Explique o papel do **ecossistema de referência** e dos **indicadores de monito
 Na ecologia de comunidades clássica, a sucessão era frequentemente interpretada como um processo linear que convergia inevitavelmente para uma única comunidade clímax. A ecologia contemporânea e a ecologia da restauração, contudo, reconhecem que ecossistemas perturbados podem seguir múltiplas trajetórias sucessionais ou permanecer retidos em **estados estáveis alternativos** (estágios alternativos).
 
 **Analise esse conceito no contexto da restauração:**  
+<<<<<<< HEAD
 a) Explique o que são **estados estáveis alternativos**, indicando que tipos de perturbações ou mecanismos (como perda de espécies-chave, regimes de fogo/pastagem ou invasão por gramíneas exóticas) podem levar uma comunidade a ficar retida em um estágio alternativo resistente à recuperação espontânea.  
 b) De que maneira o reconhecimento de estágios alternativos orienta a tomada de decisão prática na restauração (incluindo a escolha entre condução da regeneração, intervenções ativas para quebrar barreiras ou a adoção de um ecossistema alternativo na árvore de decisão de referência)?
+=======
+De que maneira o reconhecimento de estágios alternativos orienta a tomada de decisão prática na restauração (incluindo a escolha entre condução da regeneração, intervenções ativas para quebrar barreiras ou a adoção de um ecossistema alternativo na árvore de decisão de referência)?
+>>>>>>> 5723c611fe0ec0439672d7b4c4399ab173cd1d5f
 
 ---
 
@@ -54,8 +77,13 @@ b) De que maneira o reconhecimento de estágios alternativos orienta a tomada de
 
 Iniciativas globais como a Década da Restauração de Ecossistemas (2021–2030) frequentemente retratam a restauração como uma solução estritamente técnica e consensual. Em contraponto, a **Ecologia Política** e a **Ecologia Política Feminista** propõem a questão central: *"Restauração para quem e por quem?"*.
 
+<<<<<<< HEAD
 **Comente**  
 a) Como **relações desiguais de poder** (entre Estado e comunidades locais, dentro das comunidades e nas dinâmicas de gênero) e narrativas ambientais impostas de cima para baixo (*top-down*) podem gerar injustiças socioambientais, como exclusão territorial, concentração fundiária (*land grabs*) ou apagamento de saberes locais?  
+=======
+**Construa uma análise crítica contemplando:**  
+Quais princípios e práticas de governança devem ser adotados para construir uma restauração **centrada nas pessoas** e justa para Povos Indígenas e Comunidades Locais (IPs e LCs).
+>>>>>>> 5723c611fe0ec0439672d7b4c4399ab173cd1d5f
 
 ---
 
@@ -64,5 +92,9 @@ a) Como **relações desiguais de poder** (entre Estado e comunidades locais, de
 O Brasil assumiu compromissos internacionais ambiciosos no âmbito do Acordo de Paris (UNFCCC) e da Convenção sobre Diversidade Biológica (CDB), ao mesmo tempo em que possui um marco regulatório interno centrado na Lei nº 12.651/2012 (Lei de Proteção da Vegetação Nativa) e em políticas públicas específicas de recuperação da vegetação nativa.
 
 **Explique:**  
+<<<<<<< HEAD
 Como a restauração ecológica contribui simultaneamente para a **conservação da biodiversidade** e para a **mitigação e adaptação às mudanças climáticas**?  
+=======
+Como a restauração ecológica contribui simultaneamente para a **conservação da biodiversidade** (em paisagens fragmentadas) e para a **mitigação e adaptação às mudanças climáticas** (considerando o papel dos estoques de carbono e das metas brasileiras de redução de emissões e restauração de 12 milhões de hectares até 2030).  
+>>>>>>> 5723c611fe0ec0439672d7b4c4399ab173cd1d5f
 
