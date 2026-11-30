@@ -1,0 +1,90 @@
+---
+title: "Avaliação Final — Ecologia da Restauração"
+subtitle: "Universidade Federal de Pernambuco (UFPE)"
+date: "2026-11-27"
+lang: pt
+format:
+  html:
+    toc: false
+    theme: cosmo
+  pdf:
+    documentclass: article
+    geometry:
+      - top=2.5cm
+      - bottom=2.5cm
+      - left=2.5cm
+      - right=2.5cm
+---
+
+**Nome completo:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+**Matrícula:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ **Data:** \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_\_
+
+---
+
+### Instruções Gerais
+
+* **Duração:** 2 horas (120 minutos).
+* **Valor total:** 10,0 pontos (2,0 pontos por questão).
+* Responda às **5 questões discursivas** de forma clara, objetiva e fundamentada nos conceitos teóricos, legais e sociopolíticos trabalhados ao longo do semestre.
+* Recomenda-se dedicar cerca de **20 a 25 minutos** para cada questão.
+
+---
+
+### Questão 1 — Fundamentos, Contínuo Restaurativo e Estratégias de Restauração (2,0 pontos)
+
+A *Society for Ecological Restoration* (SER) define a restauração ecológica como o processo de auxiliar a recuperação de um ecossistema degradado, danificado ou destruído, diferenciando-a da ecologia da restauração. Nos últimos anos, meta-análises passaram a questionar o uso simplificado da dicotomia "restauração ativa" *versus* "restauração passiva" para avaliar o sucesso de projetos.
+
+**Com base nisso:**
+
+a) Explique o conceito de **Contínuo Restaurativo** e como a restauração ecológica se posiciona em relação a outras atividades como remediação e reabilitação.
+
+b) Apresente as **três categorias de estratégias de restauração** propostas para substituir a dicotomia passiva/ativa (restauração natural, assistida e reconstrutiva) e explique por que a comparação direta entre restauração "ativa" e "passiva" em meta-análises pode sofrer de viés de seleção (*selection bias*).
+
+---
+
+### Questão 2 — Ecologia de Comunidades: Traços Funcionais, Filtros e Facilitação (2,0 pontos)
+
+A aplicação de regras de montagem (*assembly rules*) baseadas em *pools* de espécies, filtros ambientais e traços funcionais transformou o planejamento de plantios restaurativos, deslocando o foco exclusivo de listas taxonômicas históricas para a funcionalidade e resiliência das comunidades.
+
+**Responda:**
+
+a) Explique como **filtros abióticos** e **filtros bióticos** atuam sobre o *pool* regional de espécies, relacionando-os aos padrões de **convergência** e **repulsão/divergência de traços** na montagem de uma comunidade.
+
+b) Discuta o papel da **facilitação** (como o uso de plantas enfermeiras, espécies fixadoras de nitrogênio e micorrizas) na superação de gargalos ontogenéticos de recrutamento e estabelecimento em áreas degradadas.
+
+---
+
+### Questão 3 — Escala de Paisagem, Conectividade e Priorização Espacial (2,0 pontos)
+
+O Princípio 7 da SER destaca que a restauração ganha valor cumulativo quando aplicada em larga escala, uma vez que processos ecológicos críticos operam no nível da paisagem e da bacia hidrográfica. Da mesma forma, a abordagem de Restauração de Paisagens Florestais (FLR) busca conciliar objetivos ecológicos e humanos em mosaicos heterogêneos de uso da terra.
+
+**Analise uma paisagem tropical hiper-fragmentada onde remanescentes florestais pequenos e isolados estão imersos em uma matriz de pastagem:**
+
+a) Por que a **limitação de dispersão de propágulos** compromete a persistência e a regeneração natural nesses fragmentos, e como estratégias de conectividade (corredores ecológicos e aumento da permeabilidade da matriz) mitigam esse problema?
+
+b) Considerando recursos financeiros limitados, apresente **três critérios ecológicos e socioeconômicos** para a **priorização espacial** de áreas a serem restauradas nessa paisagem.
+
+---
+
+### Questão 4 — Marco Legal Brasileiro e Viabilidade Econômica da Restauração (2,0 pontos)
+
+A Lei nº 12.651/2012 (Código Florestal) estabelece obrigações distintas para a proteção e recomposição da vegetação nativa nos imóveis rurais brasileiros por meio das **Áreas de Preservação Permanente (APPs)** e da **Reserva Legal (RL)**.
+
+**Explique:**
+
+a) As diferenças fundamentais de função legal e regras de manejo entre **APP** e **RL**, destacando o papel do **Cadastro Ambiental Rural (CAR)** e os mecanismos de regularização de passivos (recomposição, regeneração natural ou compensação via Cota de Reserva Ambiental - CRA).
+
+b) Como a legislação e os manuais técnicos viabilizam a **restauração com aproveitamento econômico na Reserva Legal** (incluindo o uso de espécies exóticas intercaladas com nativas) e qual o potencial socioeconômico da cadeia produtiva da restauração no meio rural brasileiro.
+
+---
+
+### Questão 5 — Ecologia Política, Poder e Dimensões Humanas da Restauração (2,0 pontos)
+
+Embora a restauração ecológica seja frequentemente tratada como uma solução técnica e apolítica para as crises climática e de biodiversidade, abordagens críticas da **Ecologia Política** e da **Ecologia Política Feminista (FPE)** questionam: *"Restauração para quem e por quem?"*.
+
+**Construa uma análise crítica contemplando:**
+
+a) Como **relações desiguais de poder** (entre Estado e comunidades locais, dentro das comunidades e nas dinâmicas de gênero/interseccionalidade) e leituras a-históricas da paisagem podem gerar injustiças socioambientais, como deslocamento de populações, concentração fundiária (*land grabs*) ou apagamento de saberes locais.
+
+b) Quais mudanças de governança e princípios devem ser adotados para garantir uma restauração centrada nas pessoas (*people-centered*) e protagonizada em parceria com **Povos Indígenas e Comunidades Locais (IPs e LCs)**.
